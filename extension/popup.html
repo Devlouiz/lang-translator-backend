@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SlashTranslate</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <img src="icons/icon48.png" alt="SlashTranslate" class="logo">
+    <div class="header-text">
+      <h1>SlashTranslate</h1>
+      <span class="version">v1.0.0</span>
+    </div>
+    <label class="toggle-switch" title="Enable / Disable">
+      <input type="checkbox" id="enableToggle" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <!-- Settings -->
+  <section class="section">
+    <label class="label" for="backendUrl">Backend URL</label>
+    <div class="input-row">
+      <input type="text" id="backendUrl" placeholder="http://localhost:5000">
+      <button id="saveUrl" class="btn-save">Save</button>
+    </div>
+    <p id="urlStatus" class="status-msg"></p>
+  </section>
+
+  <!-- Language Reference -->
+  <section class="section">
+    <label class="label">Supported Languages</label>
+    <input type="text" id="langSearch" placeholder="Search languages..." class="search-input">
+    <div class="lang-table-wrap">
+      <table class="lang-table">
+        <thead>
+          <tr>
+            <th>Code</th>
+            <th>Language</th>
+            <th>Native</th>
+          </tr>
+        </thead>
+        <tbody id="langBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer">
+    Type your message, add <code>/fr</code>, press <kbd>Tab</kbd> to translate.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
